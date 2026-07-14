@@ -1,13 +1,15 @@
-nteractive Super Store Sales Dashboard (Microsoft Excel)
+Interactive Super Store Sales Dashboard (Microsoft Excel)
 Overview
 
 This project is an interactive Sales Dashboard created in Microsoft Excel to analyze Super Store sales data and provide meaningful business insights.
 
 The dashboard allows users to filter data dynamically using slicers and visualize KPIs through different charts.
 
-Dashboard Preview
+## Dashboard Preview
 
-(Insert your dashboard screenshot here)
+![Dashboard](Dashboard-design.png)
+
+
 
 Features
 Interactive Region Filter
